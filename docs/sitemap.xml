@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://joschwrzr.github.io/CO2_lost_in_solution/LiS.html</loc>
-    <lastmod>2026-06-15T13:24:21.424Z</lastmod>
+    <lastmod>2026-06-22T05:40:33.460Z</lastmod>
   </url>
   <url>
     <loc>https://joschwrzr.github.io/CO2_lost_in_solution/About.html</loc>
@@ -15,5 +15,9 @@
   <url>
     <loc>https://joschwrzr.github.io/CO2_lost_in_solution/CorrectionFactors.html</loc>
     <lastmod>2026-06-16T11:33:14.947Z</lastmod>
+  </url>
+  <url>
+    <loc>https://joschwrzr.github.io/CO2_lost_in_solution/Abbreviations.html</loc>
+    <lastmod>2026-05-03T14:02:02.231Z</lastmod>
   </url>
 </urlset>

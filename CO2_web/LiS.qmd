@@ -14,6 +14,6 @@ To address this problems, we present this website as a **companion tool to our p
 
 - Practical [**guidance on incubation kinetics**](../Kinetics.html), including equilibration time, sampling frequency, and vessel design.
 
--   An interactive **calculation tool** that adjusts for temperature, pressure, pH, salinity, and soil type — delivering corrected CO₂ flux estimates with minimal user input.
+-   We also provide an interactive **calculation tool** that adjusts for temperature, pressure, pH, salinity, and soil type — delivering corrected CO₂ flux estimates with minimal user input.
 
 This resource is designed to help you achieve more reliable, reproducible, and biologically meaningful measurements of soil carbon flux.
