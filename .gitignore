@@ -54,3 +54,5 @@ rsconnect/
 
 # Ignore generated PNGs in docs/
 docs/*.png
+# Ignore all PNGs in docs/ (any level)
+docs/**/*.png
