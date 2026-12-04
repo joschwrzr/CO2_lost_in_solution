@@ -56,3 +56,6 @@ rsconnect/
 docs/*.png
 # Ignore all PNGs in docs/ (any level)
 docs/**/*.png
+
+ # Ignore this, thoug I am not sure what this is really
+docs/site_libs/
