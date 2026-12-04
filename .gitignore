@@ -51,3 +51,6 @@ rsconnect/
 # quarto
 /.quarto/
 **/*.quarto_ipynb
+
+# Ignore generated PNGs in docs/
+docs/*.png
